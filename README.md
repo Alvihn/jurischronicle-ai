@@ -4,6 +4,17 @@
 
 # JurisChronicle AI
 
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
+[![Celery + Redis](https://img.shields.io/badge/Celery%20%2B%20Redis-DC382D?logo=redis&logoColor=white)](https://docs.celeryq.dev/)
+[![Encryption: AES-256-GCM](https://img.shields.io/badge/encryption-AES--256--GCM-2E7D32)](#security-model)
+[![LLM: Gemini | Claude | OpenAI](https://img.shields.io/badge/LLM-Gemini%20%7C%20Claude%20%7C%20OpenAI-8A2BE2)](#ai-provider)
+
+**AI-assisted medical chronologies and demand letters for personal-injury firms.** Upload medical records (PDFs or phone photos), and JurisChronicle OCRs them locally, redacts PHI before anything reaches an AI model, extracts a source-cited treatment and billing chronology, verifies every quote against its page, and drafts a demand letter on your firm's letterhead. Uploads are encrypted at rest, every edit lands in a tamper-evident audit trail, and records are shredded automatically after 7 days with a destruction certificate.
+
 View your app in AI Studio: https://ai.studio/apps/d92d5849-4143-4cba-9790-1dd5e5c7573d
 
 ## Quick start
