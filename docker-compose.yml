@@ -1,0 +1,27 @@
+# Local Redis for the case store and Celery broker.
+#   docker compose --env-file .env.local up -d redis      (or: npm run redis)
+# Generate REDIS_PASSWORD first with: python -m backend.scripts.init_env
+services:
+  redis:
+    image: redis:7.4-alpine
+    command:
+      - redis-server
+      - --requirepass
+      - ${REDIS_PASSWORD:?REDIS_PASSWORD is not set - run python -m backend.scripts.init_env}
+      - --appendonly
+      - "yes"
+    ports:
+      - "127.0.0.1:6379:6379"   # loopback only; never expose Redis publicly
+    volumes:
+      - redis-data:/data        # holds only AES-256-GCM ciphertext written by the API
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -a \"$$REDIS_PASSWORD\" --no-auth-warning ping | grep PONG"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD}
+
+volumes:
+  redis-data:

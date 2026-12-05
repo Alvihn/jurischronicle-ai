@@ -1,0 +1,6 @@
+{
+  "name": "JurisChronicle AI - Legal Medical Chronology & Demand Pipeline",
+  "description": "Enterprise-grade, zero-retention legal document engine ingesting complex medical and legal PDF bundles to synthesize verified medical chronologies and attorney demand letters with deterministic guardrails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
